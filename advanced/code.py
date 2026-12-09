@@ -13,4 +13,3 @@ while True:
     # - Processing data
     # - Updating outputs
     # - And so on
-    pass
